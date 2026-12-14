@@ -2,7 +2,7 @@
 
 **The open-source approval, policy, rollback, and audit layer between AI agents and your infrastructure.**
 
-![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue) ![Node >= 22.5](https://img.shields.io/badge/node-%E2%89%A5%2022.5-brightgreen) ![Dependencies: 0 npm](https://img.shields.io/badge/npm%20dependencies-0-success) ![Tests](https://img.shields.io/badge/tests-16%20passing-success)
+![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue) ![Node >= 22.5](https://img.shields.io/badge/node-%E2%89%A5%2022.5-brightgreen) ![Dependencies: 0 npm](https://img.shields.io/badge/npm%20dependencies-0-success) ![Tests](https://img.shields.io/badge/tests-21%20passing-success)
 
 AI agents are starting to operate production — scaling clusters, provisioning instances, cleaning up resources. Signplane is the control plane that makes that survivable: every agent-proposed change is intercepted **before execution**, identity-checked, risk-scored, and routed by policy — safe changes flow in milliseconds, risky ones wait for a human, forbidden ones never reach the cloud API. Every action becomes a hash-chained, tamper-evident evidence package your auditor can verify.
 
@@ -112,7 +112,7 @@ Guide: [docs/connecting-agents.md](docs/connecting-agents.md). Pilot path from d
 node --test "test/*.test.js"
 ```
 
-16 tests: policy windows, chain tamper detection, auth/RBAC, the complete OIDC flow against a local mock IdP, all four connectors against mock servers, and an end-to-end server scenario. No network access required.
+21 tests: policy windows, chain tamper detection, auth/RBAC, the complete OIDC flow against a local mock IdP, all four connectors against mock servers, the MCP server, and an end-to-end server scenario. No network access required.
 
 ## Commercial support
 
